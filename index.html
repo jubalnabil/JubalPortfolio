@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jubal Nabil | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><a href="#home">Jubal Nabil</a></div>
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#education" onclick="closeMenu()">Education</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home">
+            <div class="hero-content">
+                <img src="jubal.jpg" alt="Jubal Nabil" class="profile-img">
+                <h1>Inspiring Young Minds to Code with Fun & Creativity</h1>
+                <p>Empowering the next generation of kid coders through hands-on learning, teamwork, and exciting digital projects.</p>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I’m an ICT innovator who builds simple, user-friendly digital solutions. With expertise in HTML, CSS, graphic design, WordPress, JavaScript, and PHP, I create websites that are both functional and visually engaging. Backed by strong IT support and freelancing skills, I deliver reliable, professional results.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-content">
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Digital Skills</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">WordPress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education & Training</h2>
+            <div class="education-content">
+                <div class="education-item">
+                    <h4>Web Development Training</h4>
+                    <p class="institution">Learning Lions - BootCamp</p>
+                    <p class="date">Jan - March 2026</p>
+                </div>
+                <div class="education-item">
+                    <h4>Mobile LEAP ICT Program</h4>
+                    <p class="institution">Learning Lions</p>
+                    <p class="date">Nov - Dec 2025</p>
+                </div>
+                <div class="education-item">
+                    <h4>Computer ICT Certificate</h4>
+                    <p class="institution">Action International</p>
+                    <p class="date">2022</p>
+                </div>
+                <div class="education-item">
+                    <h4>Computer Networking Certificate</h4>
+                    <p class="institution">Cisco Networking Academy</p>
+                    <p class="date">2021</p>
+                </div>
+                <div class="education-item">
+                    <h4>Kenya Certificate of Secondary Education</h4>
+                    <p class="institution">St. Leo's Kakuma Boys Secondary School</p>
+                    <p class="date">2014 - 2017 (Grade C Plain)</p>
+                </div>
+                <div class="education-item">
+                    <h4>Kenya Certificate of Primary Education</h4>
+                    <p class="institution">Kariba Road Primary School</p>
+                    <p class="date">2008 - 2013 (Grade B+)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <!-- Tycoon Kid Coder Website - Featured Project -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="tycoonkidcoder.png" alt="Tycoon Kid Coder Website">
+                    </div>
+                    <div class="project-content">
+                        <h3>Tycoon Kid Coder</h3>
+                        <p class="project-type">Web Development</p>
+                        <p>Inspiring Young Minds to Code with Fun & Creativity. Empowering the next generation of kid coders through hands-on learning, teamwork, and exciting digital projects.</p>
+                        <div class="project-links">
+                            <a href="https://tycoonkidcoders.netlify.app/#home" target="_blank" class="project-link">Visit Website →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section with Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-form">
+                    <h3>Send Me a Message</h3>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your Email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jubal Nabil. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
